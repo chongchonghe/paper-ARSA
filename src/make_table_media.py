@@ -125,22 +125,8 @@ def main():
               'phi_*(beta) = %7.3g  tau_thresh = %5.3g'
               % (r['name'], h, '-' if r['tvc'] is None else '%.2g' % r['tvc'], r['phis'], CELLS, g, tau_c, ps, thr))
     lines += [r'    \hline', r'    \end{tabular}',
-              r'    \caption{Representative parameters of optically thick astrophysical systems, good to a factor of '
-              r'2--3 (for the stars, $\mathcal{L}$ and $v$ to an order of magnitude), and the '
-              r'gain of the ARSA, sorted by the heat-capacity ratio $\hat{h}$. Columns are, from left to right, the system '
-              r'being described (here PPD = protoplanetary disk, AGN = active galactic nucleus, ULIRG = ultraluminous '
-              r'infrared galaxy, RGB = red giant branch, AGB = asymptotic giant branch), its characteristic density $\rho$, temperature $T$, specific opacity $\kappa$, '
-              r'velocity $v$, optical depth across the system $\mathcal{L}$, dynamic diffusion number '
-              r'$\mathcal{D} = \mathcal{M}\mathcal{L}/\mathcal{C} = \mathcal{L}v/c$, ratio of radiation to gas heat capacity '
-              r'$\hat{h} = 4a_rT^3/(\rho c_v)$, and the reduction factor that the limiter of the ARSA sets at '
-              r'$\phi_0 = 10^{-2}$ in a cell of optical depth $\mathcal{L}/100$, i.e., with 100 cells across the system, '
-              r'for isotropic radiation in three dimensions at the RSLA step $\nu_0 = 0.9/\sqrt{3}$, $\phi/\phi_0$. '
-              r'We adopt $c_v = 2\times10^8$~erg~g$^{-1}$~K$^{-1}$ for ionized hydrogen and helium, $8\times10^7$ and '
-              r'$5\times10^7$ for warm and cold molecular gas. The stellar rows are halfway in radius between the base '
-              r'of the convective envelope and the surface, in the present Sun \citep{ChristensenDalsgaard96a} and '
-              r'in a $1\,M_\odot$ star on the lower RGB, and at the base of the envelope of an AGB star with hot '
-              r'bottom burning \citep{Karakas14b, Doherty17a}; their $\mathcal{L}$ is across a pressure scale height.',
-              r'    \label{tab:media}', r'    }', r'\end{table}']
+              r'    \caption{Representative parameters of optically thick astrophysical systems and the gain $\phi/\phi_0$ of the ARSA.}',
+              r'    \label{tab:media}', r'\end{table}']
     OUT.write_text('\n'.join(lines) + '\n')
     print('wrote', OUT.relative_to(OUT.parents[1]))
 

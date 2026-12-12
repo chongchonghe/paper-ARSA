@@ -37,6 +37,8 @@ step_cmd() {   # step_cmd <step>: the script of the step in NAME, its command in
                              CMD=(julia --project=. -t 4 "$(examples)/linear_waves_rhd.jl" --no-plot --outdir=data) ;;
         pulse_drift)         NAME="src/sim_pulse_drift.jl"; CMD=(julia --project=. src/sim_pulse_drift.jl) ;;
         pulse_rest)          NAME="src/sim_pulse_rest.jl"; CMD=(julia --project=. src/sim_pulse_rest.jl) ;;
+        cyclic_pattern)      NAME="src/sim_cyclic_pattern.jl"                                    # 14 workers, about 2 h
+                             CMD=(julia --project=. src/sim_cyclic_pattern.jl) ;;
         expanding_sphere)    NAME="src/sim_expanding_sphere.jl"; CMD=(julia --project=. src/sim_expanding_sphere.jl) ;;
         mf_shocks | marshak_vaytet)
                              NAME="src/sim_$1.jl"; CMD=(julia --project=. -t 1 "src/sim_$1.jl") ;;

@@ -25,12 +25,13 @@
 # (the same in units of the initial radiation energy), dP (change of the total momentum rho v + F/c^2 relative to
 # its initial value), nphi1 (cells at phi = 1 of the 256 in x), phimin, phimax; and
 # data/cyclic_pattern_profiles.csv: T/T_lo of every run at the end. run_all.sh saves the printout in
-# data/cyclic_pattern.txt. Runs as single-threaded worker processes (NWORK); the references dominate the cost,
-# about 100 min each; about 2 h in all. logs/cyclic_pattern.progress shows each run as it ends.
+# data/cyclic_pattern.txt. Runs as NWORK single-threaded worker processes (environment variable, default 14);
+# there are 40 runs: 12 references of about 100 min each, 28 others of a few minutes; about 2 h with 14 workers,
+# about 100 min with NWORK=40. logs/cyclic_pattern.progress shows each run as it ends.
 #
-#   ./run_all.sh cyclic_pattern      (or: julia --project=. src/sim_cyclic_pattern.jl)
+#   ./run_all.sh cyclic_pattern      (or: julia --project=. src/sim_cyclic_pattern.jl; NWORK=40 ./run_all.sh ...)
 using Distributed, Printf
-const NWORK = 14
+const NWORK = parse(Int, get(ENV, "NWORK", "14"))   # worker processes; 40 runs all the jobs at once
 addprocs(NWORK; exeflags=`--project=$(Base.active_project()) -t 1`)
 const SRC = @__DIR__
 @everywhere workers() const SRC = $SRC

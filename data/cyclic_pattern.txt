@@ -1,0 +1,68 @@
+# src/sim_cyclic_pattern.jl, 2026-12-12 12:47, paper-ARSA d1d2158, Honghu.jl v0.1.0 (tree e63aa35)
+phi0 = 0.03, v/c = 0.00334 (chat/v = 8.99), 256 cells, 4 wavelengths of 64 cells, 200 wavelengths traveled; RSLA step C_r = 1.559, reference nu = 0.4
+
+== h/phi0 at the hot peak 0.03, tau_c of the cold gas 3: T_lo = 4.924e+05 K, kappa = 1.25 cm^2/g, h in [5.64e-05, 0.000899], tau_c in [1.5, 3], tau_thresh in [3.37, 3.46], cells with tau_c > tau_thresh at the start: 0/256 ==
+  rsla step 1    phi in [0.03, 0.03], sub-steps 221600; L1(T) after 25/50/100/200 wavelengths 13.5% 22.4% 23.5% 6.65%; at the end: max |W - W0| over the run 0.00119, Q - Q(t1) +4.8e-07 (thermal energy), +0.00504 (radiation energy); momentum -1.07e-10
+  arsa step 1    phi in [0.0543, 0.224], sub-steps 221600; L1(T) after 25/50/100/200 wavelengths 6.1% 10.3% 14% 14.1%; at the end: max |W - W0| over the run 0.00421, Q - Q(t1) -0.00499 (thermal energy), -52.4 (radiation energy); momentum +3.21e-08
+  ref  sub-steps 9593400; max |W - W0| over the run 3.97e-09 of the thermal energy; amplitude of T at 0/50/200 wavelengths 0.5 0.371 0.204 T_lo
+
+== h/phi0 at the hot peak 0.03, tau_c of the cold gas 5: T_lo = 4.924e+05 K, kappa = 2.083 cm^2/g, h in [5.64e-05, 0.000899], tau_c in [2.5, 5], tau_thresh in [3.37, 3.46], cells with tau_c > tau_thresh at the start: 120/256 ==
+  rsla step 1    phi in [0.03, 0.03], sub-steps 221600; L1(T) after 25/50/100/200 wavelengths 14.6% 24.6% 26.9% 9.51%; at the end: max |W - W0| over the run 0.00116, Q - Q(t1) +9.03e-07 (thermal energy), +0.00948 (radiation energy); momentum -1.08e-10
+  arsa step 1    phi in [0.107, 1], sub-steps 221600; L1(T) after 25/50/100/200 wavelengths 1.8% 2.75% 3.34% 3.36%; at the end: max |W - W0| over the run 0.00383, Q - Q(t1) -0.00425 (thermal energy), -44.6 (radiation energy); momentum +1.86e-08
+  ref  sub-steps 9593400; max |W - W0| over the run 3.22e-09 of the thermal energy; amplitude of T at 0/50/200 wavelengths 0.5 0.411 0.277 T_lo
+
+== h/phi0 at the hot peak 0.03, tau_c of the cold gas 10: T_lo = 4.924e+05 K, kappa = 4.167 cm^2/g, h in [5.64e-05, 0.000899], tau_c in [5, 9.99], tau_thresh in [3.37, 3.46], cells with tau_c > tau_thresh at the start: 256/256 ==
+  rsla step 1    phi in [0.03, 0.03], sub-steps 221600; L1(T) after 25/50/100/200 wavelengths 15.7% 26.6% 29.9% 12.7%; at the end: max |W - W0| over the run 0.00114, Q - Q(t1) +1.27e-06 (thermal energy), +0.0133 (radiation energy); momentum -1.09e-10
+  arsa step 1    phi in [1, 1], sub-steps 221600; L1(T) after 25/50/100/200 wavelengths 0.202% 0.282% 0.394% 0.475%; at the end: max |W - W0| over the run 2.85e-11, Q - Q(t1) -2.82e-11 (thermal energy), -2.96e-07 (radiation energy); momentum -1.28e-12
+  ref  sub-steps 9593400; max |W - W0| over the run 7.98e-09 of the thermal energy; amplitude of T at 0/50/200 wavelengths 0.5 0.449 0.356 T_lo
+
+== h/phi0 at the hot peak 0.1, tau_c of the cold gas 3: T_lo = 7.356e+05 K, kappa = 1.25 cm^2/g, h in [0.000188, 0.003], tau_c in [1.5, 3], tau_thresh in [3.38, 3.72], cells with tau_c > tau_thresh at the start: 0/256 ==
+  rsla step 1    phi in [0.03, 0.03], sub-steps 221600; L1(T) after 25/50/100/200 wavelengths 24.3% 13.1% 8.63% 1.6%; at the end: max |W - W0| over the run 0.0041, Q - Q(t1) +2.56e-06 (thermal energy), +0.00805 (radiation energy); momentum -5.10e-10
+  arsa step 1    phi in [0.0535, 0.242], sub-steps 221600; L1(T) after 25/50/100/200 wavelengths 13% 14.8% 8.87% 1.08%; at the end: max |W - W0| over the run 0.00381, Q - Q(t1) -0.00666 (thermal energy), -21 (radiation energy); momentum +5.79e-08
+  ref  sub-steps 9593400; max |W - W0| over the run 5.28e-09 of the thermal energy; amplitude of T at 0/50/200 wavelengths 0.5 0.235 0.0382 T_lo
+
+== h/phi0 at the hot peak 0.1, tau_c of the cold gas 5: T_lo = 7.356e+05 K, kappa = 2.083 cm^2/g, h in [0.000188, 0.003], tau_c in [2.5, 5], tau_thresh in [3.38, 3.72], cells with tau_c > tau_thresh at the start: 120/256 ==
+  rsla step 1    phi in [0.03, 0.03], sub-steps 221600; L1(T) after 25/50/100/200 wavelengths 27.5% 15.7% 13.2% 3.9%; at the end: max |W - W0| over the run 0.0041, Q - Q(t1) +3.13e-06 (thermal energy), +0.00987 (radiation energy); momentum -5.11e-10
+  arsa step 1    phi in [0.0979, 1], sub-steps 221600; L1(T) after 25/50/100/200 wavelengths 3.71% 4.1% 3.5% 1.82%; at the end: max |W - W0| over the run 0.00518, Q - Q(t1) -0.00718 (thermal energy), -22.6 (radiation energy); momentum +4.02e-08
+  ref  sub-steps 9593400; max |W - W0| over the run 3.14e-09 of the thermal energy; amplitude of T at 0/50/200 wavelengths 0.5 0.302 0.0992 T_lo
+
+== h/phi0 at the hot peak 0.1, tau_c of the cold gas 10: T_lo = 7.356e+05 K, kappa = 4.167 cm^2/g, h in [0.000188, 0.003], tau_c in [5, 9.99], tau_thresh in [3.38, 3.72], cells with tau_c > tau_thresh at the start: 256/256 ==
+  rsla step 1    phi in [0.03, 0.03], sub-steps 221600; L1(T) after 25/50/100/200 wavelengths 30.4% 18.3% 18.2% 8.41%; at the end: max |W - W0| over the run 0.00409, Q - Q(t1) +3.53e-06 (thermal energy), +0.0111 (radiation energy); momentum -5.13e-10
+  arsa step 1    phi in [1, 1], sub-steps 221600; L1(T) after 25/50/100/200 wavelengths 0.209% 0.306% 0.346% 0.265%; at the end: max |W - W0| over the run 1.96e-09, Q - Q(t1) +1.96e-09 (thermal energy), +6.16e-06 (radiation energy); momentum -1.36e-12
+  ref  sub-steps 9593400; max |W - W0| over the run 3.05e-09 of the thermal energy; amplitude of T at 0/50/200 wavelengths 0.5 0.375 0.206 T_lo
+
+== h/phi0 at the hot peak 0.3, tau_c of the cold gas 3: T_lo = 1.061e+06 K, kappa = 1.25 cm^2/g, h in [0.000564, 0.009], tau_c in [1.5, 3], tau_thresh in [3.42, 4.74], cells with tau_c > tau_thresh at the start: 0/256 ==
+  rsla step 1    phi in [0.03, 0.03], sub-steps 221600; L1(T) after 25/50/100/200 wavelengths 2.78% 1.54% 1.15% 1.17%; at the end: max |W - W0| over the run 0.0117, Q - Q(t1) +5.48e-06 (thermal energy), +0.00575 (radiation energy); momentum -2.27e-09
+  arsa step 1    phi in [0.0517, 0.286], sub-steps 221600; L1(T) after 25/50/100/200 wavelengths 14.2% 1.97% 0.851% 0.143%; at the end: max |W - W0| over the run 0.011, Q - Q(t1) -0.0091 (thermal energy), -9.55 (radiation energy); momentum +8.85e-08
+  ref  sub-steps 9593400; max |W - W0| over the run 3.13e-09 of the thermal energy; amplitude of T at 0/50/200 wavelengths 0.5 0.0806 0.000905 T_lo
+
+== h/phi0 at the hot peak 0.3, tau_c of the cold gas 5: T_lo = 1.061e+06 K, kappa = 2.083 cm^2/g, h in [0.000564, 0.009], tau_c in [2.5, 5], tau_thresh in [3.42, 4.74], cells with tau_c > tau_thresh at the start: 112/256 ==
+  rsla step 1    phi in [0.03, 0.03], sub-steps 221600; L1(T) after 25/50/100/200 wavelengths 4.95% 3.39% 1.96% 1.16%; at the end: max |W - W0| over the run 0.0117, Q - Q(t1) +6.26e-06 (thermal energy), +0.00657 (radiation energy); momentum -2.27e-09
+  arsa step 1    phi in [0.0824, 1], sub-steps 221600; L1(T) after 25/50/100/200 wavelengths 6.47% 4.27% 2.02% 0.519%; at the end: max |W - W0| over the run 0.00615, Q - Q(t1) -0.013 (thermal energy), -13.6 (radiation energy); momentum +8.40e-08
+  rsla step 0.5  phi in [0.03, 0.03], sub-steps 443200; L1(T) after 25/50/100/200 wavelengths 5.13% 3.35% 2.09% 1.18%; at the end: max |W - W0| over the run 0.0117, Q - Q(t1) +8.75e-06 (thermal energy), +0.00918 (radiation energy); momentum -2.28e-09
+  arsa step 0.5  phi in [0.2, 1], sub-steps 443200; L1(T) after 25/50/100/200 wavelengths 2% 1% 0.42% 0.0315%; at the end: max |W - W0| over the run 0.000762, Q - Q(t1) -0.00324 (thermal energy), -3.4 (radiation energy); momentum +2.68e-08
+  rsla step 0.25 phi in [0.03, 0.03], sub-steps 886200; L1(T) after 25/50/100/200 wavelengths 5.21% 3.36% 2.17% 1.21%; at the end: max |W - W0| over the run 0.0117, Q - Q(t1) +8.11e-06 (thermal energy), +0.00851 (radiation energy); momentum -2.28e-09
+  arsa step 0.25 phi in [0.402, 1], sub-steps 886200; L1(T) after 25/50/100/200 wavelengths 0.299% 0.074% 0.0528% 0.012%; at the end: max |W - W0| over the run 0.000154, Q - Q(t1) -0.00078 (thermal energy), -0.819 (radiation energy); momentum +5.91e-09
+  ref  sub-steps 9593400; max |W - W0| over the run 2.92e-09 of the thermal energy; amplitude of T at 0/50/200 wavelengths 0.5 0.155 0.0048 T_lo
+
+== h/phi0 at the hot peak 0.3, tau_c of the cold gas 10: T_lo = 1.061e+06 K, kappa = 4.167 cm^2/g, h in [0.000564, 0.009], tau_c in [5, 9.99], tau_thresh in [3.42, 4.74], cells with tau_c > tau_thresh at the start: 256/256 ==
+  rsla step 1    phi in [0.03, 0.03], sub-steps 221600; L1(T) after 25/50/100/200 wavelengths 7.66% 7.43% 5.11% 2.87%; at the end: max |W - W0| over the run 0.0117, Q - Q(t1) +6.68e-06 (thermal energy), +0.00701 (radiation energy); momentum -2.27e-09
+  arsa step 1    phi in [1, 1], sub-steps 221600; L1(T) after 25/50/100/200 wavelengths 0.289% 0.291% 0.196% 0.1%; at the end: max |W - W0| over the run 2.07e-08, Q - Q(t1) +2.06e-08 (thermal energy), +2.17e-05 (radiation energy); momentum -1.27e-12
+  ref  sub-steps 9593400; max |W - W0| over the run 5.97e-09 of the thermal energy; amplitude of T at 0/50/200 wavelengths 0.5 0.257 0.0441 T_lo
+
+== h/phi0 at the hot peak 1, tau_c of the cold gas 3: T_lo = 1.585e+06 K, kappa = 1.25 cm^2/g, h in [0.00188, 0.0301], tau_c in [1.5, 3], tau_thresh in [3.58, 121], cells with tau_c > tau_thresh at the start: 0/256 ==
+  rsla step 1    phi in [0.03, 0.03], sub-steps 221653; L1(T) after 25/50/100/200 wavelengths 3.24% 3.23% 3.27% 3.31%; at the end: max |W - W0| over the run 0.0393, Q - Q(t1) +1.44e-05 (thermal energy), +0.00453 (radiation energy); momentum -1.24e-08
+  arsa step 1    phi in [0.0496, 0.302], sub-steps 221640; L1(T) after 25/50/100/200 wavelengths 1.69% 1.57% 1.53% 1.52%; at the end: max |W - W0| over the run 0.0251, Q - Q(t1) -0.0157 (thermal energy), -4.94 (radiation energy); momentum +1.53e-07
+  ref  sub-steps 9593400; max |W - W0| over the run 4.36e-09 of the thermal energy; amplitude of T at 0/50/200 wavelengths 0.5 0.00832 8.21e-06 T_lo
+
+== h/phi0 at the hot peak 1, tau_c of the cold gas 5: T_lo = 1.585e+06 K, kappa = 2.083 cm^2/g, h in [0.00188, 0.0301], tau_c in [2.49, 5], tau_thresh in [3.58, 121], cells with tau_c > tau_thresh at the start: 88/256 ==
+  rsla step 1    phi in [0.03, 0.03], sub-steps 221674; L1(T) after 25/50/100/200 wavelengths 2.99% 3.37% 3.26% 3.31%; at the end: max |W - W0| over the run 0.0397, Q - Q(t1) +1.44e-05 (thermal energy), +0.00452 (radiation energy); momentum -1.24e-08
+  arsa step 1    phi in [0.0703, 1], sub-steps 221646; L1(T) after 25/50/100/200 wavelengths 4.72% 0.799% 0.41% 0.4%; at the end: max |W - W0| over the run 0.0263, Q - Q(t1) -0.0282 (thermal energy), -8.87 (radiation energy); momentum +1.97e-07
+  ref  sub-steps 9593400; max |W - W0| over the run 3.08e-09 of the thermal energy; amplitude of T at 0/50/200 wavelengths 0.5 0.0196 9.99e-05 T_lo
+
+== h/phi0 at the hot peak 1, tau_c of the cold gas 10: T_lo = 1.585e+06 K, kappa = 4.167 cm^2/g, h in [0.00188, 0.0301], tau_c in [4.98, 9.99], tau_thresh in [3.58, 121], cells with tau_c > tau_thresh at the start: 152/256 ==
+  rsla step 1    phi in [0.03, 0.03], sub-steps 221703; L1(T) after 25/50/100/200 wavelengths 4.95% 4.74% 3.23% 3.31%; at the end: max |W - W0| over the run 0.0397, Q - Q(t1) +1.15e-05 (thermal energy), +0.00361 (radiation energy); momentum -1.24e-08
+  arsa step 1    phi in [0.108, 1], sub-steps 221665; L1(T) after 25/50/100/200 wavelengths 0.787% 0.193% 0.186% 0.175%; at the end: max |W - W0| over the run 0.00479, Q - Q(t1) -0.0204 (thermal energy), -6.41 (radiation energy); momentum +3.47e-08
+  ref  sub-steps 9593400; max |W - W0| over the run 2.96e-09 of the thermal energy; amplitude of T at 0/50/200 wavelengths 0.5 0.0769 0.00108 T_lo
+
+wrote data/cyclic_pattern.csv and data/cyclic_pattern_profiles.csv

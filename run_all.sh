@@ -83,7 +83,7 @@ figures() {
     step table_media > /dev/null                 # Table 1 (tables/tab_media.tex); numbers of Secs. 3.4 and 6.2
     step waves_rsla > /dev/null                  # Fig. 2; numbers of Sec. 2.4
     local f
-    for f in rsla_accuracy waves_arsa linear_waves pulse_drift mf_shocks marshak_vaytet expanding_sphere theta_scan; do
+    for f in rsla_accuracy waves_arsa linear_waves pulse_drift mf_shocks marshak_vaytet expanding_sphere theta_scan cyclic_pattern; do
         "$PY" "src/make_$f.py"                   # every figure of the paper
     done
     echo "figures in figures/, Table 1 in tables/"
@@ -93,7 +93,7 @@ case ${1:-all} in
     all)
         pids=(); names=()
         for s in linear_waves_rhd mf_shocks marshak_vaytet rsla_accuracy theta_scan m1_stability \
-                 convective_layers m1_checks pulse_drift pulse_rest expanding_sphere; do
+                 convective_layers m1_checks pulse_drift pulse_rest expanding_sphere cyclic_pattern; do
             job "$s"
         done
         wait_jobs

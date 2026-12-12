@@ -40,6 +40,7 @@ copy_to_paper.sh                  for the authors: copies figures/ and tables/ i
 | Fig. 6 | `expanding_sphere.pdf` | `make_expanding_sphere.py` | `expanding_sphere.csv` (`expanding_sphere`) |
 | Figs. 7, 8 | `shocks_Tgas.pdf`, `shocks_Trad.pdf` | `make_mf_shocks.py` | `mf_shocks*.csv` (`mf_shocks`) |
 | Fig. 9 | `marshak_vaytet.pdf` | `make_marshak_vaytet.py` | `marshak_vaytet_*.csv` (`marshak_vaytet`) |
+| Fig. (closed test, OJA revision) | `cyclic_pattern.pdf` | `make_cyclic_pattern.py` | `cyclic_pattern.csv` (`cyclic_pattern`) |
 | Fig. A.10, Table A.2 | `theta_scan.pdf`; Table A.2 typed in | `make_theta_scan.py` | `theta_curves.csv`, `theta_scan.csv` (`theta_scan`) |
 
 Figures are in `figures/`. `make_waves_rsla.py` also writes `waves_RSLA_P0.1.pdf` (Fig. 2 at $\mathcal{P} = 0.1$, $\phi = 3\times10^{-3}$), which the paper does not show.
@@ -54,6 +55,7 @@ All files are in `data/`. Units are cgs, temperatures in K, errors are fractions
 - **`expanding_sphere.csv`**: box means at 13 radii: `phi0`, `method`, `r_out_R0`, `t_s`, `Tg_mean_K`, `Tg_min_K`, `Tg_max_K`, `Tr_mean_K`, `phi_min`, `phi_max`, `T_exact_K` (eq:sphere_adiabat).
 - **`mf_shocks.csv`**: one row per test (1 subcritical; 3 supercritical at $\phi_0 = 0.03$; 2 supercritical at the equal-accuracy $\phi_0$): `phi0`, `h_max`, `tau_c_min`, `tau_c_max`, `L1_rsla`, `L1_arsa`, `L1_arsa_fluxform`, `cells_phi1`, and the total energy in the box [erg] at the start (`Etot0`) and at $t_{\rm end}$ (`Etot_ref`, `Etot_rsla`, `Etot_arsa`). `_profiles.csv`: $T$, $T_{\rm rad}$ and `phi_arsa` at $t_{\rm end}$. `_match.csv`: the equal-accuracy $\phi_0$ and `speedup_substeps`.
 - **`marshak_vaytet_scores.csv`**: `phi0`, `L1_rsla`, `L1_arsa`, and the RSLA of equal accuracy (`phi0_rsla_matched`, `speedup`). `_profiles.csv`: $T$, $T_{{\rm rad},g}$, $\phi_g$ at $\phi_0 = 0.01$. `_groups.csv`: `kappa`, `tau_c` per group. `_budget.csv`: share [%] of each group in the flux and the heating. `_attribution.csv`: $\hat c$ reduced in some groups only.
+- **`cyclic_pattern.csv`**: the closed periodic test ($\phi_0 = 0.03$, 256 cells, 200 wavelengths traveled), one row per run and wavelength traveled: `hr` ($\hat h/\phi_0$ at the hot peak), `tau_cold` ($\tau_{\rm c}$ of the cold gas), `run` (`rsla`, `arsa`), `step` (radiation step / RSLA step), `cycle`, `l1` (relative $L_1$ error of $T$ against $\hat c = c$), `dmean` (mean $T$ minus the reference's, in $T_{\rm lo}$), `amp`, `phase` (the $m = 4$ Fourier mode of $T$, in $T_{\rm lo}$ and cells, phase relative to the reference), `dW_th`, `dQ_th` (change of the total energy $W$ and of the scheme's $Q = \sum(\rho e + E/\phi)$ since the first step, in units of the initial thermal energy), `dW_rad`, `dQ_rad` (the same in units of the initial radiation energy), `dP` (relative change of $\sum(\rho v + F/c^2)$), `nphi1` (cells at $\phi = 1$ of 256), `phimin`, `phimax`. `cyclic_pattern_profiles.csv`: $T/T_{\rm lo}$ of every run, the references included, at the end.
 - **`rsla_accuracy_systems.csv`**: per system of Table 1: `tau`, `tau_v_c` ($\mathcal{D}$), `h`, `slowdown` (eq:slowdown), `region`.
 - **`theta_scan.csv`**: per case, `nu_pi`, `active`, `max_g_below`, `theta_star`, `nu_formula` (eq:numax) and the parameters. `theta_curves.csv`: $\nu_{\rm crit}(\theta)$ for Fig. A.10.
 - **`media_parameters.md`**: derivation and sources of the star-formation, disk and stellar rows of Table 1 (input).
@@ -86,6 +88,7 @@ All files are in `data/`. Units are cgs, temperatures in K, errors are fractions
 | App. A.2: absorbing anisotropic cells stable in all 300, 1197 and 1365 cases (1D flux along the axis, 2D in the plane, 3D any direction), also at the bound itself | `m1/absorbing_scan.json` (rules `gap` and `actual`); `m1_checks.txt` |
 | App. A.2: thin anisotropic M1 cells stable in 1–3D up to $\lvert\vec F\rvert/cE = 0.999$; Jacobian speed up to 1.7 times $T_{dd}^{1/2}$ | `m1_stability.txt` |
 | Table A.2 | `theta_scan.csv` |
+| Closed test: largest $L_1$ error over 200 wavelengths, ARSA $0.3$–$17\%$ against RSLA $21$–$35\%$ in all 12 cases; largest $\lvert W - W_0\rvert$ up to $3.5$ times the RSLA's at $\hat h/\phi_0 = 0.03$, smaller at $\hat h/\phi_0 \geq 0.3$; both fall with the step | `cyclic_pattern.txt`, `cyclic_pattern.csv` |
 | Sec. 3.1.4: dropping $K_F$ shifts the condition by $0.40$ at $\nu\tau_F = 1.8\times10^4$ | `m1/dropped_momentum_counterexample.json` |
 | Sec. 3.1.9: wave-speed correction unstable in 110 of 936 cases | `checks/check_wavespeed.py` |
 | Sec. 3.3: multigroup checkerboard stable in 4000 random cases | `checks/check_multigroup.py` |
